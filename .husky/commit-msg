@@ -1,0 +1,5 @@
+commit_msg=$(cat "$1")
+if [ -z "$commit_msg" ]; then
+  echo "Error: Commit message cannot be empty"
+  exit 1
+fi

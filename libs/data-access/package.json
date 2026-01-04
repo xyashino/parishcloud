@@ -6,6 +6,9 @@
   "main": "./src/index.js",
   "types": "./src/index.d.ts",
   "dependencies": {
-    "tslib": "^2.3.0"
+    "tslib": "^2.3.0",
+    "@supabase/supabase-js": "^2.89.0",
+    "vitest": "^4.0.8",
+    "@nx/vite": "22.3.3"
   }
 }
